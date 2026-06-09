@@ -19,3 +19,7 @@ app/build/
 
 # Kotlin compiler output
 .kotlin/
+
+# Test placeholders
+app/src/androidTest/
+app/src/test/

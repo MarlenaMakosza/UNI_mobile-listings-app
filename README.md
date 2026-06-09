@@ -2,7 +2,7 @@
 
 Android app for browsing and managing sale listings — university project built with Kotlin, Jetpack Compose and Retrofit.
 
-> Last updated: May 2025
+> Last updated: June 2025
 
 ## Tech stack
 
